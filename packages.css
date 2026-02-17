@@ -1,0 +1,92 @@
+.packages__main {
+  padding-top: 2rem;
+}
+
+.background {
+  background: url(./image/plans-background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: grayscale(40%);
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  z-index: -7;
+}
+
+.packages {
+  width: 80%;
+  margin: 1rem 0;
+  border: 4px solid #1e351e;
+  border-left: none;
+  opacity: 90%;
+}
+
+.packages:hover,
+.packages:active {
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  border-color: #ff5454;
+}
+
+.packages a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  padding: 2rem;
+  position: relative;
+}
+
+.package__badge {
+  position: absolute;
+  top: 0px;
+  right: 40px;
+  font-size: 0.8rem;
+  color: white;
+  background-color: #ff5454;
+  padding: 0.5rem;
+  border-radius: 3px;
+  overflow: clip;
+}
+
+.package__title2 {
+  color: rgb(113, 111, 111);
+}
+
+.packages__description {
+  padding: 1rem;
+  border: 1px solid #0e4f1f;
+  font-size: 1.25rem;
+  color: #0e4f1f;
+  background: white;
+}
+
+.clear__fix {
+  clear: both;
+}
+
+#plus {
+  background-color: rgba(213, 255, 220, 0.95);
+}
+
+#free {
+  background-color: rgba(234, 252, 237, 0.95);
+  float: right;
+  border-right: none;
+  border: 4px solid #1e351e;
+}
+
+#free:hover,
+#free:active {
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  border-color: #ff5454;
+}
+
+#premium {
+  background-color: rgba(14, 79, 31, 0.95);
+}
+#premium .package__title1 {
+  color: white;
+}
+#premium .package__title2 {
+  color: #bbb;
+}
